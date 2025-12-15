@@ -1,0 +1,1571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Ultimate Divine Intervention Guide | USMLEWise</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      /* USMLEWise Brand Colors */
+      --navy-900: #1a2e4a;
+      --navy-800: #1e3a5f;
+      --navy-700: #234b7a;
+      --navy-600: #2c5f99;
+      --red-700: #b91c1c;
+      --red-600: #dc2626;
+      --red-500: #ef4444;
+      --white: #ffffff;
+      --gray-50: #f9fafb;
+      --gray-100: #f3f4f6;
+      --gray-200: #e5e7eb;
+      --gray-300: #d1d5db;
+      --gray-400: #9ca3af;
+      --gray-500: #6b7280;
+      --gray-600: #4b5563;
+      --gray-700: #374151;
+      --gray-800: #1f2937;
+      --font-display: 'Montserrat', system-ui, sans-serif;
+      --font-body: 'Open Sans', system-ui, sans-serif;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: var(--font-body);
+      background: var(--gray-50);
+      color: var(--gray-800);
+      line-height: 1.6;
+      font-size: 16px;
+    }
+
+    /* Top Bar */
+    .top-bar {
+      background: var(--navy-900);
+      padding: 12px 24px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .top-bar-text {
+      color: var(--white);
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    .top-bar-link {
+      color: var(--white);
+      background: var(--red-600);
+      padding: 6px 14px;
+      border-radius: 4px;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      transition: background 0.2s;
+    }
+
+    .top-bar-link:hover {
+      background: var(--red-700);
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, var(--navy-900) 0%, var(--navy-700) 100%);
+      color: var(--white);
+      padding: 0;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: 
+        url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+      pointer-events: none;
+    }
+
+    .hero-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 48px;
+      align-items: center;
+      padding: 60px 32px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero-content {
+      max-width: 700px;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(220, 38, 38, 0.9);
+      color: var(--white);
+      padding: 8px 16px;
+      border-radius: 4px;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+      animation: fadeInUp 0.6s ease-out;
+    }
+
+    .hero h1 {
+      font-family: var(--font-display);
+      font-size: clamp(2.2rem, 5vw, 3.2rem);
+      font-weight: 800;
+      line-height: 1.15;
+      margin-bottom: 16px;
+      animation: fadeInUp 0.6s ease-out 0.1s backwards;
+    }
+
+    .hero h1 .highlight {
+      color: var(--red-500);
+    }
+
+    .hero-subtitle {
+      font-size: 1.15rem;
+      color: rgba(255,255,255,0.85);
+      max-width: 550px;
+      margin-bottom: 28px;
+      line-height: 1.7;
+      animation: fadeInUp 0.6s ease-out 0.2s backwards;
+    }
+
+    .hero-stats {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 32px;
+      animation: fadeInUp 0.6s ease-out 0.3s backwards;
+    }
+
+    .stat {
+      text-align: left;
+    }
+
+    .stat-value {
+      font-family: var(--font-display);
+      font-size: 2.5rem;
+      font-weight: 800;
+      color: var(--white);
+      line-height: 1;
+    }
+
+    .stat-value .red {
+      color: var(--red-500);
+    }
+
+    .stat-label {
+      font-size: 13px;
+      color: rgba(255,255,255,0.6);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-top: 4px;
+      font-weight: 600;
+    }
+
+    .hero-logo {
+      animation: fadeInUp 0.6s ease-out 0.2s backwards;
+    }
+
+    .hero-logo img {
+      width: 220px;
+      height: 220px;
+      object-fit: contain;
+      filter: drop-shadow(0 8px 24px rgba(0,0,0,0.3));
+    }
+
+    /* Red Accent Bar */
+    .accent-bar {
+      height: 6px;
+      background: linear-gradient(90deg, var(--red-600) 0%, var(--red-500) 50%, var(--red-600) 100%);
+    }
+
+    /* Navigation */
+    .nav {
+      background: var(--white);
+      border-bottom: 1px solid var(--gray-200);
+      padding: 0 24px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    }
+
+    .nav-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: flex;
+      gap: 4px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+    }
+
+    .nav-inner::-webkit-scrollbar {
+      display: none;
+    }
+
+    .nav-link {
+      padding: 16px 18px;
+      font-family: var(--font-display);
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--gray-600);
+      text-decoration: none;
+      white-space: nowrap;
+      transition: all 0.2s;
+      border-bottom: 3px solid transparent;
+      margin-bottom: -1px;
+    }
+
+    .nav-link:hover {
+      color: var(--navy-700);
+      background: var(--gray-50);
+    }
+
+    .nav-link.active {
+      color: var(--navy-800);
+      border-bottom-color: var(--red-600);
+    }
+
+    /* Main Content */
+    .main {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+    }
+
+    /* Section Headers */
+    .section {
+      margin-bottom: 56px;
+    }
+
+    .section-header {
+      margin-bottom: 28px;
+    }
+
+    .section-number {
+      font-family: var(--font-display);
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--red-600);
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      margin-bottom: 8px;
+    }
+
+    .section h2 {
+      font-family: var(--font-display);
+      font-size: 1.85rem;
+      font-weight: 800;
+      color: var(--navy-800);
+      margin-bottom: 10px;
+    }
+
+    .section-desc {
+      font-size: 1.05rem;
+      color: var(--gray-600);
+      max-width: 650px;
+    }
+
+    /* Quick Reference Table */
+    .table-container {
+      background: var(--white);
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+      overflow: hidden;
+      border: 1px solid var(--gray-200);
+    }
+
+    .table-header {
+      background: linear-gradient(135deg, var(--navy-800) 0%, var(--navy-700) 100%);
+      color: var(--white);
+      padding: 20px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .table-header h3 {
+      font-family: var(--font-display);
+      font-size: 1.15rem;
+      font-weight: 700;
+    }
+
+    .priority-legend {
+      display: flex;
+      gap: 16px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+
+    .priority-legend span {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .table-scroll {
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 700px;
+    }
+
+    th {
+      background: var(--gray-100);
+      padding: 14px 16px;
+      text-align: left;
+      font-family: var(--font-display);
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: var(--gray-600);
+      border-bottom: 2px solid var(--gray-200);
+    }
+
+    td {
+      padding: 14px 16px;
+      border-bottom: 1px solid var(--gray-200);
+      vertical-align: top;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    tr:hover {
+      background: rgba(220, 38, 38, 0.03);
+    }
+
+    .episode-num {
+      font-family: var(--font-display);
+      font-weight: 700;
+      color: var(--navy-700);
+      font-size: 0.95rem;
+      white-space: nowrap;
+    }
+
+    .topic-name {
+      font-weight: 600;
+      color: var(--gray-800);
+    }
+
+    .priority-stars {
+      white-space: nowrap;
+    }
+
+    .star {
+      color: var(--red-500);
+      font-size: 1.1rem;
+    }
+
+    .star.empty {
+      color: var(--gray-300);
+    }
+
+    .why-text {
+      color: var(--gray-600);
+      font-size: 14px;
+      line-height: 1.5;
+    }
+
+    /* Phase Cards */
+    .phase-card {
+      background: var(--white);
+      border-radius: 12px;
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+      margin-bottom: 20px;
+      overflow: hidden;
+      border: 1px solid var(--gray-200);
+      transition: box-shadow 0.2s;
+    }
+
+    .phase-card:hover {
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    }
+
+    .phase-header {
+      padding: 20px 24px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      border-bottom: 1px solid transparent;
+      transition: border-color 0.2s, background 0.2s;
+    }
+
+    .phase-header:hover {
+      background: var(--gray-50);
+    }
+
+    .phase-card.open .phase-header {
+      border-bottom-color: var(--gray-200);
+    }
+
+    .phase-header-left {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .phase-icon {
+      width: 52px;
+      height: 52px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
+      flex-shrink: 0;
+    }
+
+    .phase-1 .phase-icon {
+      background: linear-gradient(135deg, #dbeafe 0%, #bfdbfe 100%);
+    }
+
+    .phase-2 .phase-icon {
+      background: linear-gradient(135deg, #fee2e2 0%, #fecaca 100%);
+    }
+
+    .phase-3 .phase-icon {
+      background: linear-gradient(135deg, #d1fae5 0%, #a7f3d0 100%);
+    }
+
+    .phase-title-group h3 {
+      font-family: var(--font-display);
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--navy-800);
+      margin-bottom: 2px;
+    }
+
+    .phase-meta {
+      font-size: 13px;
+      color: var(--gray-500);
+    }
+
+    .phase-toggle {
+      width: 36px;
+      height: 36px;
+      border-radius: 8px;
+      background: var(--gray-100);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.3s, background 0.2s;
+      flex-shrink: 0;
+      color: var(--gray-600);
+    }
+
+    .phase-card.open .phase-toggle {
+      transform: rotate(180deg);
+      background: var(--navy-700);
+      color: var(--white);
+    }
+
+    .phase-content {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s ease-out;
+    }
+
+    .phase-card.open .phase-content {
+      max-height: 2000px;
+    }
+
+    .phase-inner {
+      padding: 24px;
+    }
+
+    .episode-group {
+      margin-bottom: 24px;
+    }
+
+    .episode-group:last-child {
+      margin-bottom: 0;
+    }
+
+    .episode-group h4 {
+      font-family: var(--font-display);
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--navy-700);
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .episode-group h4::before {
+      content: '';
+      width: 4px;
+      height: 18px;
+      background: var(--red-500);
+      border-radius: 2px;
+    }
+
+    .episode-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .episode-item {
+      background: var(--gray-50);
+      border: 1px solid var(--gray-200);
+      border-radius: 8px;
+      padding: 14px 18px;
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+    }
+
+    .ep-badge {
+      background: var(--navy-700);
+      color: var(--white);
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 12px;
+      padding: 5px 10px;
+      border-radius: 4px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .ep-info strong {
+      font-family: var(--font-display);
+      color: var(--gray-800);
+      display: block;
+      margin-bottom: 3px;
+      font-size: 0.95rem;
+    }
+
+    .ep-info p {
+      color: var(--gray-600);
+      font-size: 14px;
+      line-height: 1.5;
+    }
+
+    .skip-note {
+      background: rgba(220, 38, 38, 0.06);
+      border-left: 4px solid var(--red-500);
+      padding: 16px 20px;
+      border-radius: 0 8px 8px 0;
+      margin-top: 20px;
+    }
+
+    .skip-note h5 {
+      font-family: var(--font-display);
+      color: var(--red-600);
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 8px;
+    }
+
+    .skip-note ul {
+      list-style: none;
+      color: var(--gray-600);
+      font-size: 14px;
+    }
+
+    .skip-note li {
+      padding: 3px 0;
+      padding-left: 20px;
+      position: relative;
+    }
+
+    .skip-note li::before {
+      content: '×';
+      position: absolute;
+      left: 0;
+      color: var(--red-500);
+      font-weight: bold;
+    }
+
+    /* Holy Trinity Callout */
+    .holy-trinity {
+      background: linear-gradient(135deg, var(--navy-800) 0%, var(--navy-700) 100%);
+      border-radius: 12px;
+      padding: 28px;
+      color: var(--white);
+      margin-bottom: 24px;
+      position: relative;
+      overflow: hidden;
+      border-left: 5px solid var(--red-500);
+    }
+
+    .holy-trinity::before {
+      content: '★';
+      position: absolute;
+      right: 20px;
+      top: 20px;
+      font-size: 48px;
+      opacity: 0.1;
+    }
+
+    .holy-trinity h4 {
+      font-family: var(--font-display);
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--red-500);
+      margin-bottom: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .holy-trinity .ep-nums {
+      font-family: var(--font-display);
+      font-size: 1.8rem;
+      font-weight: 800;
+      margin-bottom: 14px;
+    }
+
+    .holy-trinity p {
+      color: rgba(255,255,255,0.85);
+      font-size: 0.95rem;
+      line-height: 1.6;
+      max-width: 580px;
+    }
+
+    .holy-trinity .highlight {
+      color: var(--red-400);
+      font-weight: 600;
+    }
+
+    /* Pro Tips */
+    .tips-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+    }
+
+    .tip-card {
+      background: var(--white);
+      border-radius: 10px;
+      padding: 22px;
+      border: 1px solid var(--gray-200);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .tip-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+    }
+
+    .tip-icon {
+      width: 42px;
+      height: 42px;
+      background: linear-gradient(135deg, var(--red-500) 0%, var(--red-600) 100%);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      margin-bottom: 14px;
+    }
+
+    .tip-card h4 {
+      font-family: var(--font-display);
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--navy-800);
+      margin-bottom: 6px;
+    }
+
+    .tip-card p {
+      color: var(--gray-600);
+      font-size: 14px;
+      line-height: 1.5;
+    }
+
+    /* Minimum Playlist */
+    .min-playlist {
+      background: linear-gradient(135deg, var(--navy-800) 0%, var(--navy-700) 100%);
+      border-radius: 12px;
+      padding: 32px;
+      color: var(--white);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .min-playlist::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 200px;
+      height: 100%;
+      background: linear-gradient(135deg, var(--red-600) 0%, var(--red-500) 100%);
+      clip-path: polygon(30% 0, 100% 0, 100% 100%, 0% 100%);
+      opacity: 0.15;
+    }
+
+    .min-playlist h3 {
+      font-family: var(--font-display);
+      font-size: 1.4rem;
+      font-weight: 800;
+      margin-bottom: 6px;
+      position: relative;
+    }
+
+    .min-playlist .subtitle {
+      opacity: 0.8;
+      margin-bottom: 20px;
+      font-size: 1rem;
+      position: relative;
+    }
+
+    .min-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 20px;
+      position: relative;
+    }
+
+    .min-item {
+      background: rgba(255,255,255,0.15);
+      backdrop-filter: blur(10px);
+      padding: 10px 16px;
+      border-radius: 6px;
+      font-weight: 600;
+      font-size: 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      border: 1px solid rgba(255,255,255,0.2);
+    }
+
+    .min-item .check {
+      color: var(--red-400);
+    }
+
+    .min-footer {
+      padding-top: 16px;
+      border-top: 1px solid rgba(255,255,255,0.15);
+      font-size: 14px;
+      opacity: 0.85;
+      position: relative;
+    }
+
+    /* CTA Section */
+    .cta-section {
+      background: var(--gray-100);
+      border-radius: 12px;
+      padding: 36px;
+      text-align: center;
+      border: 2px solid var(--gray-200);
+      margin-top: 48px;
+    }
+
+    .cta-section h3 {
+      font-family: var(--font-display);
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--navy-800);
+      margin-bottom: 10px;
+    }
+
+    .cta-section p {
+      color: var(--gray-600);
+      margin-bottom: 20px;
+      max-width: 500px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .cta-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--red-600);
+      color: var(--white);
+      padding: 14px 28px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 1rem;
+      transition: background 0.2s, transform 0.2s;
+    }
+
+    .cta-button:hover {
+      background: var(--red-700);
+      transform: translateY(-2px);
+    }
+
+    /* Footer */
+    .footer {
+      background: var(--navy-900);
+      color: rgba(255,255,255,0.7);
+      padding: 48px 24px;
+    }
+
+    .footer-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .footer-logo img {
+      width: 80px;
+      height: 80px;
+      object-fit: contain;
+    }
+
+    .footer-text {
+      text-align: center;
+      max-width: 600px;
+    }
+
+    .footer-text p {
+      font-size: 14px;
+      line-height: 1.6;
+      margin-bottom: 8px;
+    }
+
+    .footer-text .brand {
+      font-family: var(--font-display);
+      font-weight: 700;
+      color: var(--white);
+      font-size: 1rem;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 24px;
+      margin-top: 8px;
+    }
+
+    .footer-links a {
+      color: rgba(255,255,255,0.6);
+      text-decoration: none;
+      font-size: 13px;
+      transition: color 0.2s;
+    }
+
+    .footer-links a:hover {
+      color: var(--white);
+    }
+
+    /* Animations */
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .hero-inner {
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding: 48px 24px;
+      }
+
+      .hero-content {
+        max-width: 100%;
+      }
+
+      .hero-subtitle {
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .hero-stats {
+        justify-content: center;
+      }
+
+      .hero-logo {
+        order: -1;
+      }
+
+      .hero-logo img {
+        width: 140px;
+        height: 140px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .top-bar {
+        flex-direction: column;
+        gap: 8px;
+        padding: 10px 16px;
+      }
+
+      .hero-inner {
+        padding: 36px 20px;
+      }
+
+      .hero-stats {
+        gap: 20px;
+      }
+
+      .stat-value {
+        font-size: 2rem;
+      }
+
+      .section h2 {
+        font-size: 1.5rem;
+      }
+
+      .phase-header {
+        padding: 16px 18px;
+      }
+
+      .phase-header-left {
+        gap: 12px;
+      }
+
+      .phase-icon {
+        width: 44px;
+        height: 44px;
+        font-size: 18px;
+      }
+
+      .phase-title-group h3 {
+        font-size: 1.05rem;
+      }
+
+      .phase-inner {
+        padding: 18px;
+      }
+
+      .holy-trinity {
+        padding: 22px;
+      }
+
+      .table-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+      }
+
+      .priority-legend {
+        font-size: 11px;
+        gap: 10px;
+      }
+
+      th, td {
+        padding: 10px 12px;
+      }
+
+      .tips-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .min-playlist {
+        padding: 24px;
+      }
+
+      .cta-section {
+        padding: 28px 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Top Bar -->
+  <div class="top-bar">
+    <span class="top-bar-text">🎯 Need help with your USMLE prep or Residency Match?</span>
+    <a href="https://usmlewise.com" class="top-bar-link">Visit USMLEWise →</a>
+  </div>
+
+  <!-- Hero -->
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span>📚</span>
+          <span>Free Resource</span>
+        </div>
+        <h1>The Ultimate Guide to<br><span class="highlight">Divine Intervention</span> Podcasts</h1>
+        <p class="hero-subtitle">Master Step 2 CK with the highest-yield episodes — organized by phase, prioritized by impact, and backed by high-scorer experiences.</p>
+        <div class="hero-stats">
+          <div class="stat">
+            <div class="stat-value">18<span class="red">+</span></div>
+            <div class="stat-label">Must-Listen Episodes</div>
+          </div>
+          <div class="stat">
+            <div class="stat-value">3</div>
+            <div class="stat-label">Study Phases</div>
+          </div>
+          <div class="stat">
+            <div class="stat-value"><span class="red">+</span>15-20</div>
+            <div class="stat-label">Point Boost Reported</div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-logo">
+        <img src="USMLEWise_Logo.png" alt="USMLEWise Logo">
+      </div>
+    </div>
+  </header>
+
+  <!-- Accent Bar -->
+  <div class="accent-bar"></div>
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="#quick-ref" class="nav-link active">Quick Reference</a>
+      <a href="#phase-1" class="nav-link">Phase 1: Foundation</a>
+      <a href="#phase-2" class="nav-link">Phase 2: Core Prep</a>
+      <a href="#phase-3" class="nav-link">Phase 3: Final Stretch</a>
+      <a href="#tips" class="nav-link">Pro Tips</a>
+      <a href="#minimum" class="nav-link">Minimum Playlist</a>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="main">
+    <!-- Quick Reference Table -->
+    <section id="quick-ref" class="section">
+      <div class="section-header">
+        <div class="section-number">Quick Reference</div>
+        <h2>Must-Listen Episodes at a Glance</h2>
+        <p class="section-desc">Scan this table to find exactly what you need. Priority ratings are based on community consensus and high-scorer reports.</p>
+      </div>
+
+      <div class="table-container">
+        <div class="table-header">
+          <h3>Episode Priority Guide</h3>
+          <div class="priority-legend">
+            <span><span class="star">★★★</span> Non-negotiable</span>
+            <span><span class="star">★★☆</span> Highly Recommended</span>
+            <span><span class="star">★☆☆</span> Time Permitting</span>
+          </div>
+        </div>
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr>
+                <th>Episode(s)</th>
+                <th>Topic</th>
+                <th>Priority</th>
+                <th>Why It Matters</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="episode-num">37, 97, 184</td>
+                <td class="topic-name">Risk Factors & Preventive Medicine</td>
+                <td class="priority-stars"><span class="star">★★★</span></td>
+                <td class="why-text">The "Holy Trinity" — equivalent to Pathoma Ch 1-3. Covers screening, risk factors, causes of death.</td>
+              </tr>
+              <tr>
+                <td class="episode-num">143, 197</td>
+                <td class="topic-name">Biostatistics & Bias</td>
+                <td class="priority-stars"><span class="star">★★★</span></td>
+                <td class="why-text">Conceptual biostats mastery. Study design, p-values, confidence intervals, bias types.</td>
+              </tr>
+              <tr>
+                <td class="episode-num">123, 276</td>
+                <td class="topic-name">Ethics & Professionalism</td>
+                <td class="priority-stars"><span class="star">★★★</span></td>
+                <td class="why-text">Informed consent, confidentiality, end-of-life, professional conduct scenarios.</td>
+              </tr>
+              <tr>
+                <td class="episode-num">230, 234, 275</td>
+                <td class="topic-name">Quality & Safety</td>
+                <td class="priority-stars"><span class="star">★★★</span></td>
+                <td class="why-text">Root cause analysis, medication errors, diagnostic errors, sentinel events.</td>
+              </tr>
+              <tr>
+                <td class="episode-num">250</td>
+                <td class="topic-name">Vaccines (Ultra HY)</td>
+                <td class="priority-stars"><span class="star">★★★</span></td>
+                <td class="why-text">Complete immunization schedules, special populations, contraindications.</td>
+              </tr>
+              <tr>
+                <td class="episode-num">325</td>
+                <td class="topic-name">Screening Guidelines</td>
+                <td class="priority-stars"><span class="star">★★★</span></td>
+                <td class="why-text">Updated USPSTF screening criteria — colonoscopy, mammogram, Pap, AAA, etc.</td>
+              </tr>
+              <tr>
+                <td class="episode-num">Free 120</td>
+                <td class="topic-name">Free 120 Walkthrough</td>
+                <td class="priority-stars"><span class="star">★★★</span></td>
+                <td class="why-text">Essential final phase listening — understand official question logic.</td>
+              </tr>
+              <tr>
+                <td class="episode-num">132</td>
+                <td class="topic-name">Social Sciences / Healthcare</td>
+                <td class="priority-stars"><span class="star">★★</span><span class="star empty">☆</span></td>
+                <td class="why-text">Insurance, social determinants, health policy basics.</td>
+              </tr>
+              <tr>
+                <td class="episode-num">277</td>
+                <td class="topic-name">Infection Control</td>
+                <td class="priority-stars"><span class="star">★★</span><span class="star empty">☆</span></td>
+                <td class="why-text">Isolation precautions, sterilization, hospital infection protocols.</td>
+              </tr>
+              <tr>
+                <td class="episode-num">337</td>
+                <td class="topic-name">Drug Ads / Pharma Questions</td>
+                <td class="priority-stars"><span class="star">★★</span><span class="star empty">☆</span></td>
+                <td class="why-text">Interpreting drug advertisement studies — newer exam format.</td>
+              </tr>
+              <tr>
+                <td class="episode-num">363, 364</td>
+                <td class="topic-name">Confounding vs Effect Modification</td>
+                <td class="priority-stars"><span class="star">★★</span><span class="star empty">☆</span></td>
+                <td class="why-text">Critical epidemiology concepts explained clearly.</td>
+              </tr>
+              <tr>
+                <td class="episode-num">137</td>
+                <td class="topic-name">Next Best Step Series</td>
+                <td class="priority-stars"><span class="star">★★</span><span class="star empty">☆</span></td>
+                <td class="why-text">Clinical decision-making and management sequencing.</td>
+              </tr>
+              <tr>
+                <td class="episode-num">228, 268</td>
+                <td class="topic-name">Palliative Care</td>
+                <td class="priority-stars"><span class="star">★★</span><span class="star empty">☆</span></td>
+                <td class="why-text">Hospice vs palliative, advanced directives, end-of-life conversations.</td>
+              </tr>
+              <tr>
+                <td class="episode-num">29-32</td>
+                <td class="topic-name">Medicine Shelf Review (~9 hrs)</td>
+                <td class="priority-stars"><span class="star">★</span><span class="star empty">☆☆</span></td>
+                <td class="why-text">Comprehensive IM review — 50-60% of Step 2 content. Optional if short on time.</td>
+              </tr>
+              <tr>
+                <td class="episode-num">36</td>
+                <td class="topic-name">Ophthalmology</td>
+                <td class="priority-stars"><span class="star">★</span><span class="star empty">☆☆</span></td>
+                <td class="why-text">High-yield neuro/ophtho integration. Review if weak on eye findings.</td>
+              </tr>
+              <tr>
+                <td class="episode-num">204, 231, 236</td>
+                <td class="topic-name">Military/VA Medicine</td>
+                <td class="priority-stars"><span class="star">★</span><span class="star empty">☆☆</span></td>
+                <td class="why-text">TBI, PTSD, military-specific scenarios — increasingly tested.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Phase 1 -->
+    <section id="phase-1" class="section">
+      <div class="section-header">
+        <div class="section-number">Phase 1</div>
+        <h2>Foundation Building</h2>
+        <p class="section-desc">Early prep or if you have 8+ weeks. Build your broad knowledge base with comprehensive reviews.</p>
+      </div>
+
+      <div class="phase-card phase-1 open">
+        <div class="phase-header" onclick="togglePhase(this)">
+          <div class="phase-header-left">
+            <div class="phase-icon">📖</div>
+            <div class="phase-title-group">
+              <h3>Foundation Building (Optional)</h3>
+              <span class="phase-meta">Best for: Early prep with 8+ weeks remaining</span>
+            </div>
+          </div>
+          <div class="phase-toggle">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
+          </div>
+        </div>
+        <div class="phase-content">
+          <div class="phase-inner">
+            <p style="margin-bottom: 20px; color: var(--gray-600);">If you're starting early or have ample time, DI's shelf review episodes provide comprehensive subject coverage. These are long (~2 hours each) but give you the "big picture" foundation.</p>
+            
+            <div class="episode-group">
+              <h4>What to Listen To</h4>
+              <div class="episode-list">
+                <div class="episode-item">
+                  <span class="ep-badge">Ep 29-32</span>
+                  <div class="ep-info">
+                    <strong>Medicine Shelf Review (~9 hours)</strong>
+                    <p>Comprehensive Internal Medicine coverage — this makes up 50-60% of Step 2 CK. Your highest-yield foundation investment.</p>
+                  </div>
+                </div>
+                <div class="episode-item">
+                  <span class="ep-badge">Surgery</span>
+                  <div class="ep-info">
+                    <strong>Surgery Shelf Review</strong>
+                    <p>Similarly comprehensive surgical basics. Surgery is a smaller portion of the exam, so prioritize Medicine first.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="skip-note">
+              <h5>Skip This Phase If:</h5>
+              <ul>
+                <li>You're already mid-prep and scoring well on UWorld</li>
+                <li>You have less than 6 weeks until your exam</li>
+                <li>You're confident in your IM/Surgery foundations</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Phase 2 -->
+    <section id="phase-2" class="section">
+      <div class="section-header">
+        <div class="section-number">Phase 2</div>
+        <h2>Daily Integration (Core Prep)</h2>
+        <p class="section-desc">Throughout your dedicated study period. Reinforce concepts alongside UWorld with 1-2 episodes daily.</p>
+      </div>
+
+      <div class="phase-card phase-2 open">
+        <div class="phase-header" onclick="togglePhase(this)">
+          <div class="phase-header-left">
+            <div class="phase-icon">🎯</div>
+            <div class="phase-title-group">
+              <h3>Core High-Yield Episodes</h3>
+              <span class="phase-meta">Listen during commutes, workouts, or study breaks</span>
+            </div>
+          </div>
+          <div class="phase-toggle">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
+          </div>
+        </div>
+        <div class="phase-content">
+          <div class="phase-inner">
+            <!-- Holy Trinity Callout -->
+            <div class="holy-trinity">
+              <h4>★ The "Holy Trinity" — Start Here</h4>
+              <div class="ep-nums">Episodes 37, 97, 184</div>
+              <p>These are to Step 2 CK what Pathoma Chapters 1-3 are to Step 1. They cover screening guidelines, risk factors, and "most common causes of death." One <span class="highlight">268 scorer reported 10-15 extra questions correct</span> from these three episodes alone. Listen early, plan to re-listen before your exam.</p>
+            </div>
+
+            <div class="episode-group">
+              <h4>Core Episodes to Complete</h4>
+              <div class="episode-list">
+                <div class="episode-item">
+                  <span class="ep-badge">Ep 143, 197</span>
+                  <div class="ep-info">
+                    <strong>Biostatistics & Bias</strong>
+                    <p>Divine's conceptual approach makes biostats click. After ~1.5 hours, you'll solve questions without brute-force formulas.</p>
+                  </div>
+                </div>
+                <div class="episode-item">
+                  <span class="ep-badge">Ep 123, 276</span>
+                  <div class="ep-info">
+                    <strong>Ethics & Professionalism</strong>
+                    <p>"Free points" if you know the scenarios. Informed consent, confidentiality, end-of-life, professional conduct.</p>
+                  </div>
+                </div>
+                <div class="episode-item">
+                  <span class="ep-badge">Ep 230, 234, 275</span>
+                  <div class="ep-info">
+                    <strong>Quality & Safety</strong>
+                    <p>Increasingly tested. Root cause analysis, medication errors, diagnostic errors, sentinel events vs near-misses.</p>
+                  </div>
+                </div>
+                <div class="episode-item">
+                  <span class="ep-badge">Ep 132</span>
+                  <div class="ep-info">
+                    <strong>Healthcare Systems</strong>
+                    <p>Insurance basics, social determinants, health policy — prevents silly mistakes.</p>
+                  </div>
+                </div>
+                <div class="episode-item">
+                  <span class="ep-badge">Ep 277</span>
+                  <div class="ep-info">
+                    <strong>Infection Control</strong>
+                    <p>Isolation precautions, sterilization, hospital protocols. Know airborne vs droplet vs contact cold.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="episode-group">
+              <h4>Targeted Add-Ons Based on Weak Areas</h4>
+              <div class="episode-list">
+                <div class="episode-item">
+                  <span class="ep-badge">Ep 36</span>
+                  <div class="ep-info">
+                    <strong>Ophthalmology</strong>
+                    <p>High-yield if you're getting destroyed by neuro/ophtho questions on UWorld.</p>
+                  </div>
+                </div>
+                <div class="episode-item">
+                  <span class="ep-badge">Ep 337</span>
+                  <div class="ep-info">
+                    <strong>Drug Ads / Pharma Questions</strong>
+                    <p>Master the newer exam format for interpreting drug advertisement studies.</p>
+                  </div>
+                </div>
+                <div class="episode-item">
+                  <span class="ep-badge">Ep 363, 364</span>
+                  <div class="ep-info">
+                    <strong>Confounding vs Effect Modification</strong>
+                    <p>Brief episodes that save you from classic biostats trap answers.</p>
+                  </div>
+                </div>
+                <div class="episode-item">
+                  <span class="ep-badge">Ep 137</span>
+                  <div class="ep-info">
+                    <strong>Next Best Step Series</strong>
+                    <p>Sharpen your clinical decision-making for "What's the next best step?" questions.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Phase 3 -->
+    <section id="phase-3" class="section">
+      <div class="section-header">
+        <div class="section-number">Phase 3</div>
+        <h2>Final Stretch (Last 2-3 Weeks)</h2>
+        <p class="section-desc">Cement high-yield facts fresh for test day. Many students report significant score boosts from this phase.</p>
+      </div>
+
+      <div class="phase-card phase-3 open">
+        <div class="phase-header" onclick="togglePhase(this)">
+          <div class="phase-header-left">
+            <div class="phase-icon">🚀</div>
+            <div class="phase-title-group">
+              <h3>Must-Do Final Week Playlist</h3>
+              <span class="phase-meta">Memory-heavy topics you want fresh on exam day</span>
+            </div>
+          </div>
+          <div class="phase-toggle">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
+          </div>
+        </div>
+        <div class="phase-content">
+          <div class="phase-inner">
+            <div class="episode-group">
+              <h4>Re-Listen & Reinforce</h4>
+              <div class="episode-list">
+                <div class="episode-item">
+                  <span class="ep-badge">Ep 37, 97, 184</span>
+                  <div class="ep-info">
+                    <strong>Risk Factors — AGAIN</strong>
+                    <p>Yes, re-listen. High scorers listen 2-3x over dedicated, with a final pass the day before the exam.</p>
+                  </div>
+                </div>
+                <div class="episode-item">
+                  <span class="ep-badge">Ep 250</span>
+                  <div class="ep-info">
+                    <strong>Vaccines (Ultra HY)</strong>
+                    <p>The "Ultra HY Vaccine Podcast" — don't confuse age cutoffs or special population rules under pressure.</p>
+                  </div>
+                </div>
+                <div class="episode-item">
+                  <span class="ep-badge">Ep 325</span>
+                  <div class="ep-info">
+                    <strong>Screening Guidelines</strong>
+                    <p>Updated USPSTF criteria. Know colonoscopy, mammogram, Pap, AAA screening start ages and intervals cold.</p>
+                  </div>
+                </div>
+                <div class="episode-item">
+                  <span class="ep-badge">Ep 123, 276, 228, 268</span>
+                  <div class="ep-info">
+                    <strong>Ethics & Palliative Care</strong>
+                    <p>Refresh ethical scenarios plus hospice vs palliative distinctions, advanced directives, breaking bad news.</p>
+                  </div>
+                </div>
+                <div class="episode-item">
+                  <span class="ep-badge">Ep 143, 197</span>
+                  <div class="ep-info">
+                    <strong>Biostats at 2x Speed</strong>
+                    <p>Rapid conceptual refresh for any graphs or abstracts you'll see on exam.</p>
+                  </div>
+                </div>
+                <div class="episode-item">
+                  <span class="ep-badge">Free 120</span>
+                  <div class="ep-info">
+                    <strong>Free 120 Walkthrough Series</strong>
+                    <p>Essential. Divine's review of official NBME questions — understand why answers are right or wrong.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pro Tips -->
+    <section id="tips" class="section">
+      <div class="section-header">
+        <div class="section-number">Pro Tips</div>
+        <h2>Maximize Your Efficiency</h2>
+        <p class="section-desc">Battle-tested strategies from high scorers who've used DI podcasts effectively.</p>
+      </div>
+
+      <div class="tips-grid">
+        <div class="tip-card">
+          <div class="tip-icon">📝</div>
+          <h4>Active Listening > Background Noise</h4>
+          <p>Download Divine's slides (available on his website) and highlight along with the audio. Makes review 10x faster.</p>
+        </div>
+        <div class="tip-card">
+          <div class="tip-icon">⏰</div>
+          <h4>Use Dead Time Strategically</h4>
+          <p>Commute, gym, chores, cooking. Perfect for when you're too fried for questions but still want to learn.</p>
+        </div>
+        <div class="tip-card">
+          <div class="tip-icon">⚡</div>
+          <h4>2x Speed is Your Friend</h4>
+          <p>Once you've heard an episode, re-listens at 1.5-2x speed save time while cementing concepts.</p>
+        </div>
+        <div class="tip-card">
+          <div class="tip-icon">🎯</div>
+          <h4>Quality Over Quantity</h4>
+          <p>Don't half-listen to 50 episodes. It's better to truly absorb the core high-yield episodes than to skim dozens.</p>
+        </div>
+        <div class="tip-card">
+          <div class="tip-icon">🔁</div>
+          <h4>Repetition is the Secret Weapon</h4>
+          <p>High scorers listen to Risk Factors 3-4 times. Spaced repetition works for audio too.</p>
+        </div>
+        <div class="tip-card">
+          <div class="tip-icon">📊</div>
+          <h4>Let Data Guide You</h4>
+          <p>UWorld and NBMEs reveal your weak areas. Getting destroyed by ophtho? Queue up Ep 36.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Minimum Playlist -->
+    <section id="minimum" class="section">
+      <div class="min-playlist">
+        <h3>The "I Have No Time" Minimum Playlist</h3>
+        <p class="subtitle">If you can only listen to a handful, make it these ~6-8 hours of audio:</p>
+        <div class="min-list">
+          <div class="min-item"><span class="check">✓</span> Ep 37, 97, 184 (Risk Factors)</div>
+          <div class="min-item"><span class="check">✓</span> Ep 143 (Biostatistics)</div>
+          <div class="min-item"><span class="check">✓</span> Ep 123 (Ethics)</div>
+          <div class="min-item"><span class="check">✓</span> Ep 250 (Vaccines)</div>
+          <div class="min-item"><span class="check">✓</span> Ep 230 (Quality & Safety)</div>
+          <div class="min-item"><span class="check">✓</span> Free 120 Walkthrough</div>
+        </div>
+        <p class="min-footer">This covers the highest-yield cross-cutting content. Paired with UWorld and NBMEs, this is your efficiency floor.</p>
+      </div>
+    </section>
+
+    <!-- Final Word -->
+    <section class="section" style="text-align: center; max-width: 650px; margin: 0 auto 32px;">
+      <h2 style="font-family: var(--font-display); font-size: 1.6rem; font-weight: 800; color: var(--navy-800); margin-bottom: 16px;">Final Word</h2>
+      <p style="color: var(--gray-600); font-size: 1rem; line-height: 1.7; margin-bottom: 14px;">Divine Intervention podcasts won't replace question practice — but they're the perfect complement. They fill knowledge gaps, reinforce concepts, and deliver those "aha" moments that make tricky questions click.</p>
+      <p style="color: var(--gray-600); font-size: 1rem; line-height: 1.7;">Students have reported <strong style="color: var(--navy-800);">15-20 point score jumps</strong> from strategic DI listening in the final weeks. The key is focused, repeated exposure to the highest-yield episodes — not trying to listen to everything.</p>
+      <p style="margin-top: 24px; font-family: var(--font-display); font-size: 1.15rem; color: var(--navy-700); font-weight: 700;">Your Step 2 CK success is closer than you think. 🎯</p>
+    </section>
+
+    <!-- CTA Section -->
+    <div class="cta-section">
+      <h3>Need More Help With Your USMLE Prep?</h3>
+      <p>USMLEWise offers comprehensive coaching for USMLE exams and Residency Match preparation — from study planning to interview prep.</p>
+      <a href="https://usmlewise.com" class="cta-button">
+        <span>Explore USMLEWise</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <img src="USMLEWise_Logo.png" alt="USMLEWise">
+      </div>
+      <div class="footer-text">
+        <p class="brand">USMLEWise</p>
+        <p>Compiled from high-scorer experiences, Reddit r/Step2 community recommendations, and Divine Intervention podcast descriptions.</p>
+        <p style="font-size: 12px; opacity: 0.7;">Divine Intervention Podcast is created by Dr. Divine. This guide is for educational purposes only.</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://usmlewise.com">USMLEWise.com</a>
+        <a href="https://divineinterventionpodcasts.com">Divine Intervention Podcasts</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Toggle phase cards
+    function togglePhase(header) {
+      const card = header.closest('.phase-card');
+      card.classList.toggle('open');
+    }
+
+    // Navigation active state on scroll
+    const sections = document.querySelectorAll('section[id]');
+    const navLinks = document.querySelectorAll('.nav-link');
+
+    window.addEventListener('scroll', () => {
+      let current = '';
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop - 100;
+        if (scrollY >= sectionTop) {
+          current = section.getAttribute('id');
+        }
+      });
+
+      navLinks.forEach(link => {
+        link.classList.remove('active');
+        if (link.getAttribute('href') === `#${current}`) {
+          link.classList.add('active');
+        }
+      });
+    });
+
+    // Smooth scroll for nav links
+    navLinks.forEach(link => {
+      link.addEventListener('click', (e) => {
+        e.preventDefault();
+        const targetId = link.getAttribute('href');
+        const targetSection = document.querySelector(targetId);
+        if (targetSection) {
+          targetSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    });
+  </script>
+</body>
+</html>
